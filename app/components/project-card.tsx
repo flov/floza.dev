@@ -13,10 +13,18 @@ export function ProjectList() {
             <Image
               src={project.image}
               alt={project.imageAlt}
-              width={2752}
-              height={1536}
-              sizes="(min-width: 48rem) 720px, 100vw"
-              className="mb-5 h-auto w-full rounded-xl ring-1 ring-foreground/10"
+              width={project.imageWidth}
+              height={project.imageHeight}
+              sizes={
+                project.imageHeight > project.imageWidth
+                  ? "256px"
+                  : "(min-width: 48rem) 720px, 100vw"
+              }
+              className={`mb-5 h-auto w-full rounded-xl ring-1 ring-foreground/10 ${
+                project.imageHeight > project.imageWidth
+                  ? "mx-auto max-w-64"
+                  : ""
+              }`}
             />
           ) : null}
           <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">

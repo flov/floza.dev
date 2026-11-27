@@ -114,6 +114,8 @@ export const projects = [
     href: "https://phoenix-convention.com/",
     hrefLabel: "Phoenix Fire Convention",
     image: "/projects/phoenix-fire-convention/mockup-fan.png",
+    imageWidth: 2752,
+    imageHeight: 1536,
     imageAlt:
       "Phoenix Fire Convention app on iPhone: map, profile, timetable, and event screens in a fan layout",
     bullets: [
@@ -131,6 +133,30 @@ export const projects = [
       {
         label: "Android App",
         href: "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd.in%2FdGsKySem&urlhash=Jtgh&mt=SdKSrpbtjNuM9P7mSHPlfGpTfMN_OjIwsId4BhdarbTr6IL1ijAN7aME2uPgZL482k-OH0zyF0KjK-kbiH8JQhRGfC18yIv2hRzqIkjxWmW2nnGjEq7rncLqURk5ffNZBQDnxUUSNY7Rc4t1L2p4gLL81henDbxcr5zLG-Ob5v69fdoCbW7yRWPgBxQdP0w1&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_detail_base%3BCoXY7eEtRVanDG9234N8ig%3D%3D",
+      },
+    ],
+  },
+  {
+    title: "Yet Another Calory Tracker",
+    subtitle: "iPhone app to log meals by typing, speaking, or snapping a photo",
+    period: "June 2026 – ongoing",
+    href: "https://yact-xi.vercel.app/",
+    hrefLabel: "yact-xi.vercel.app",
+    image: "/projects/yet-another-calory-tracker/mockup-fan.png",
+    imageWidth: 2752,
+    imageHeight: 1536,
+    imageAlt:
+      "Yet Another Calory Tracker on iPhone: calorie ring, photo meal log, voice logging, and goals screens in a fan layout",
+    bullets: [
+      "A simple calorie tracker without barcode scanning or clutter: type, say, or photograph what you ate.",
+      "A multimodal LLM detects the foods in a photo and estimates calories and macros for each item.",
+      "Voice logging turns a spoken meal into an entry; goals, history, and weight tracking round it out.",
+      "Built with React Native and Expo, with a Next.js marketing site.",
+    ],
+    repos: [
+      {
+        label: "iPhone App",
+        href: "https://apps.apple.com/us/app/yet-another-calory-tracker/id6785466415",
       },
     ],
   },
